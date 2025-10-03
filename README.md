@@ -34,11 +34,5 @@
   <img height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavo-lima17&theme=radical&hide_border=true&include_all_commits=true&count_private=true&layout=compact&card_width=320" />
 </div>
 
----
-### 🌐 Onde me encontrar:
-- [💼 LinkedIn](https://www.linkedin.com/in/https://www.linkedin.com/in/gustavo-silva-669a18250/)
-
-
-
 
 
